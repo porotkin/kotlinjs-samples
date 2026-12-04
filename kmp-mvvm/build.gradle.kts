@@ -12,5 +12,5 @@ plugins {
 }
 
 plugins.withType<NodeJsRootPlugin> {
-    the<NpmExtension>().override("webpack", "5.112.2")
+    the<NpmExtension>().override("webpack", "5.113.0")
 }
